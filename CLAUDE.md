@@ -6,7 +6,9 @@
      derive from the code (layout, dependency lists) does not. -->
 
 ## Project
-<One or two sentences: what this is, what it produces, what it deliberately is not.>
+The owner's investment research, plus front-end exploration and experiments built on public market data. Not financial advice, and not a record of the owner's money in public.
+
+**This repo is code only and PUBLIC; all research and all of the owner's financial information live in the private repo `PeterFriedrich/investment-research-data`, cloned at the gitignored `data/raw/private/`.** No account, balance, holding, position size, trade, transaction, income, spending figure or institution of the owner's goes in a tracked file here: not in code, tests, fixtures, docs, TODO items, handoffs, commit messages or PR text, and not in a built page. Demos and tests use public market data and made-up holdings. Research findings reach this repo only when the owner says so.
 
 - **Who it's for:** <the reader or user, concretely>
 - **What it answers:** <the question, in plain language>

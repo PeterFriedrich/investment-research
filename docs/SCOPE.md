@@ -12,4 +12,4 @@ no bullet here — the brief already carries `docs/DECISIONS.md`.
 
 ## Out of scope
 
-- <**Thing not to recommend** — one line on why not; pointer if any.>
+- **The owner's real money or research in this repo, or real holdings in a demo** — it's public, and a public history can't be cleaned; those live in the private `investment-research-data` (CLAUDE.md, Project).
